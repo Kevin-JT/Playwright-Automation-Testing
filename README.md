@@ -371,6 +371,20 @@ are **not** intended for uncontrolled live execution in this project.
 
 ---
 
+## License
+
+This project's original automation code and documentation are licensed under
+the MIT License. See [LICENSE](LICENSE) for the full license text.
+
+The MIT grant applies only to original project material that the copyright
+holder is authorized to license. Third-party dependencies retain their
+respective licenses, and the Practice Software Testing application, website,
+trademarks, assets, and other third-party material are not relicensed by this
+repository's MIT notice. No affiliation with, or endorsement by, the
+application owner is implied.
+
+---
+
 <div align="center">
 
 ### Repository
