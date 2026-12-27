@@ -1,0 +1,15 @@
+node_modules/
+.env
+playwright-report/
+test-results/
+reports/
+coverage/
+dist/
+*.log
+.env.*
+!.env.example
+playwright/.auth/
+blob-report/
+.DS_Store
+.vscode/
+.idea/
